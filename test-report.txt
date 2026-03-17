@@ -1,0 +1,168 @@
+--------------------------------------------------------------------------------
+
+[2026-03-15 12:43:56] INFO: WebDriver closed
+[2026-03-15 12:43:57] INFO: WebDriver initialized successfully
+[2026-03-15 12:43:57] TEST STARTED: User Login Test
+Description: Verify user can log into Mascom.rs
+
+[2026-03-15 12:43:59] INFO: Navigated to homepage: https://www.mascom.rs/sr
+[2026-03-15 12:44:06] INFO: Login successful: true
+[2026-03-15 12:44:06] TEST PASSED ✓: User Login Test
+Description: Verify user can log into Mascom.rs
+Result: Test executed successfully
+--------------------------------------------------------------------------------
+
+[2026-03-15 12:44:06] INFO: WebDriver closed
+[2026-03-15 12:44:08] INFO: WebDriver initialized successfully
+[2026-03-15 12:44:08] TEST STARTED: Profile Data Verification Test
+Description: Verify user can login and access profile data
+
+[2026-03-15 12:44:12] INFO: Navigated to homepage: https://www.mascom.rs/sr
+[2026-03-15 12:44:17] INFO: Login successful: true
+[2026-03-15 12:44:20] INFO: Profile check passed: true
+[2026-03-15 12:44:20] TEST PASSED ✓: Profile Data Verification Test
+Description: Verify user can login and access profile data
+Result: Test executed successfully
+--------------------------------------------------------------------------------
+
+[2026-03-15 12:44:20] INFO: WebDriver closed
+[2026-03-15 12:44:21] INFO: WebDriver initialized successfully
+[2026-03-15 12:44:21] TEST STARTED: Add Products and Verify Total Test
+Description: Dynamically add 3 products from different categories (CD, LP, DVD), save their prices, and verify cart total matches sum of individual prices
+
+[2026-03-15 12:44:23] INFO: Navigated to homepage: https://www.mascom.rs/sr
+[2026-03-15 12:45:17] INFO: Products added: 3
+[2026-03-15 12:45:17] INFO: Product 1: Kaleo - A/B (CD) - 1799.00 RSD
+[2026-03-15 12:45:17] INFO: Product 2: Kraftwerk - The Mix (German Version) (White Vinyl) (LP) - 5399.00 RSD
+[2026-03-15 12:45:17] INFO: Product 3: Eric Clapton - Crossroads Guitar Festival 2023 (DVD) - 4499.00 RSD
+[2026-03-15 12:45:17] INFO: Expected total: 11697.00 RSD
+[2026-03-15 12:45:19] INFO: Cart has exactly 3 items: true
+[2026-03-15 12:45:21] INFO: Actual cart total: 11697.00 RSD
+[2026-03-15 12:45:21] INFO: Totals match: true
+[2026-03-15 12:45:21] TEST PASSED ✓: Add Products and Verify Total Test
+Description: Dynamically add 3 products from different categories (CD, LP, DVD), save their prices, and verify cart total matches sum of individual prices
+Result: Test executed successfully
+--------------------------------------------------------------------------------
+
+[2026-03-15 12:45:21] INFO: WebDriver closed
+[2026-03-15 12:45:23] INFO: WebDriver initialized successfully
+[2026-03-15 12:45:23] TEST STARTED: Page Load Performance Test
+Description: Measure page load times for 6 pages
+
+[2026-03-15 12:45:27] INFO: Homepage: 4161ms
+[2026-03-15 12:45:27] INFO: muzika.1.90.html?pack[]=3: 696ms
+[2026-03-15 12:45:28] INFO: muzika.1.90.html?pack[]=4: 620ms
+[2026-03-15 12:45:29] INFO: muzika.1.90.html?pack[]=2: 656ms
+[2026-03-15 12:45:29] INFO: o-nama.1.95.html: 521ms
+[2026-03-15 12:45:30] INFO: vesti.1.92.html: 510ms
+
+================================================================================
+                       PERFORMANCE TEST RESULTS
+================================================================================
+Page Load Performance:
+----------------------------------------
+Homepage                      : 4161 ms
+muzika.1.90.html?pack[]=3     : 696 ms
+muzika.1.90.html?pack[]=4     : 620 ms
+muzika.1.90.html?pack[]=2     : 656 ms
+o-nama.1.95.html              : 521 ms
+vesti.1.92.html               : 510 ms
+----------------------------------------
+Average: 1194.00 ms
+
+================================================================================
+
+[2026-03-15 12:45:30] TEST PASSED ✓: Page Load Performance Test
+Description: Measure page load times for 6 pages
+Result: Test executed successfully
+--------------------------------------------------------------------------------
+
+[2026-03-15 12:45:30] INFO: WebDriver closed
+[2026-03-15 12:45:31] INFO: WebDriver initialized successfully
+[2026-03-15 12:45:31] TEST STARTED: Company Information Test
+Description: Collect company information
+
+
+================================================================================
+                         COMPANY INFORMATION
+================================================================================
+================================================================================
+Website: https://www.mascom.rs
+Current URL: https://www.mascom.rs/sr/o-nama.1.95.html
+Page Title: O nama | Mascom
+--------------------------------------------------------------------------------
+COMPANY DETAILS:
+Mascom EC d.o.o. Beograd,
+Trg Nikole Pašića 7/402 office@mascom.rs PIB: 100041019
+Tekući račun: 265-1610310003359-32 Matični br.: 17194640
+Delatnost: 5920 "Snimanje i izdavanje zvučnih zapisa i muzike
+--------------------------------------------------------------------------------
+Description: Prodaja muzičkih diskova, ploča i opreme
+Location: Beograd, Srbija
+Categories: CD, LP, DVD, Blu-ray, Vinyl, Kasete
+Services: Prodaja muzike, Mascom Publishing, Tin Drum Music
+================================================================================
+
+================================================================================
+
+[2026-03-15 12:45:37] TEST PASSED ✓: Company Information Test
+Description: Collect company information
+Result: Test executed successfully
+--------------------------------------------------------------------------------
+
+[2026-03-15 12:45:37] INFO: WebDriver closed
+[2026-03-15 12:45:39] INFO: WebDriver initialized successfully
+[2026-03-15 12:45:39] TEST STARTED: Search Functionality Test (BONUS)
+Description: Verify search works
+
+[2026-03-15 12:45:43] INFO: Navigated to homepage: https://www.mascom.rs/sr
+[2026-03-15 12:45:50] INFO: Search successful: true
+[2026-03-15 12:45:50] TEST PASSED ✓: Search Functionality Test (BONUS)
+Description: Verify search works
+Result: Test executed successfully
+--------------------------------------------------------------------------------
+
+[2026-03-15 12:45:50] INFO: WebDriver closed
+[2026-03-15 12:45:52] INFO: WebDriver initialized successfully
+[2026-03-15 12:45:52] TEST STARTED: Category Navigation Test (BONUS)
+Description: Verify category navigation
+
+[2026-03-15 12:45:56] INFO: Navigated to homepage: https://www.mascom.rs/sr
+[2026-03-15 12:46:08] INFO: Category navigation successful
+[2026-03-15 12:46:08] TEST PASSED ✓: Category Navigation Test (BONUS)
+Description: Verify category navigation
+Result: Test executed successfully
+--------------------------------------------------------------------------------
+
+[2026-03-15 12:46:09] INFO: WebDriver closed
+[2026-03-15 12:46:10] INFO: WebDriver initialized successfully
+[2026-03-15 12:46:10] TEST STARTED: Cart Item Count Test (BONUS)
+Description: Verify cart tracks items
+
+[2026-03-15 12:46:14] INFO: Navigated to homepage: https://www.mascom.rs/sr
+[2026-03-15 12:46:51] INFO: Cart item count: 2
+[2026-03-15 12:46:51] TEST PASSED ✓: Cart Item Count Test (BONUS)
+Description: Verify cart tracks items
+Result: Test executed successfully
+--------------------------------------------------------------------------------
+
+[2026-03-15 12:46:51] INFO: WebDriver closed
+[2026-03-15 12:46:53] INFO: WebDriver initialized successfully
+[2026-03-15 12:46:53] TEST STARTED: Mascom Klub Loyalty Test (BONUS)
+Description: Check or uncheck Mascom klub membership from loyalty program page
+
+[2026-03-15 12:46:57] INFO: Navigated to homepage: https://www.mascom.rs/sr
+[2026-03-15 12:47:02] INFO: Login successful: true
+[2026-03-15 12:47:10] INFO: Mascom klub membership toggle successful: true
+[2026-03-15 12:47:10] TEST PASSED ✓: Mascom Klub Loyalty Test (BONUS)
+Description: Check or uncheck Mascom klub membership from loyalty program page
+Result: Test executed successfully
+--------------------------------------------------------------------------------
+
+[2026-03-15 12:47:10] INFO: WebDriver closed
+
+================================================================================
+                           TEST EXECUTION COMPLETED
+================================================================================
+Report generated at: 2026-03-15 12:47:10
+================================================================================
